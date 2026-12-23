@@ -84,6 +84,17 @@
       ]
     },
     {
+      "game": "Acrobat Mission",
+      "system": "snes",
+      "crc": [
+        "0DA18A10"
+      ],
+      "english": "native",
+      "patches": [],
+      "note": "The Japanese release already has its text in English.",
+      "note_ja": "日本版の時点で、ゲーム内テキストは英語です。"
+    },
+    {
       "game": "Action Pachio",
       "system": "snes",
       "crc": [
@@ -99,7 +110,9 @@
         "F953B79A"
       ],
       "english": "none",
-      "patches": []
+      "patches": [],
+      "note": "Sold in English on computers as A-Train (1992).",
+      "note_ja": "海外ではパソコン版が『A-Train』の題名で発売されています（1992年）。"
     },
     {
       "game": "Akagawa Jirou - Majo-tachi no Nemuri",
@@ -334,7 +347,9 @@
         "C9067671"
       ],
       "english": "none",
-      "patches": []
+      "patches": [],
+      "note": "Sold in English on the Sega Genesis as Arcus Odyssey (1991).",
+      "note_ja": "海外ではGenesis版が『Arcus Odyssey』の題名で発売されています（1991年）。"
     },
     {
       "game": "Aretha",
@@ -755,6 +770,24 @@
       "patches": []
     },
     {
+      "game": "Bike Daisuki! Hashiriya Tamashii",
+      "system": "snes",
+      "crc": [
+        "B363FC99"
+      ],
+      "english": "patch",
+      "patches": [
+        {
+          "by": "MrRichard999",
+          "version": "1.0",
+          "status": "complete",
+          "url": "https://cdromance.com/translations/bike-daisuki-hashiriya-tamashii-rider-s-spirits-english-translation"
+        }
+      ],
+      "note": "Sold in English as Rider's Spirits on current consoles (2024).",
+      "note_ja": "現行の家庭用ゲーム機向けに『Rider's Spirits』の題名で海外でも発売されています（2024年）。"
+    },
+    {
       "game": "Bing Bing! Bingo",
       "system": "snes",
       "crc": [
@@ -1103,8 +1136,8 @@
       ],
       "english": "native",
       "patches": [],
-      "note": "The Japanese release already has its text in English.",
-      "note_ja": "日本版の時点で、ゲーム内テキストは英語です。"
+      "note": "The Japanese release already has its text in English. Star Force, Star Soldier and Starship Hector were each sold in English on the NES; this compilation was not.",
+      "note_ja": "日本版の時点で、ゲーム内テキストは英語です。収録の『Star Force』『Star Soldier』『Starship Hector』はそれぞれ海外でNES版が発売されていますが、このオムニバスは発売されていません。"
     },
     {
       "game": "Casper",
@@ -1259,6 +1292,24 @@
       "patches": []
     },
     {
+      "game": "Clock Tower",
+      "system": "snes",
+      "crc": [
+        "CBCD0DAD"
+      ],
+      "english": "patch",
+      "patches": [
+        {
+          "by": "Aeon Genesis",
+          "version": "1.01",
+          "status": "complete",
+          "url": "https://cdromance.com/translations/clock-tower-english-translation-2"
+        }
+      ],
+      "note": "Sold in English as Clock Tower: Rewind, an enhanced version, on current consoles and PC (2024).",
+      "note_ja": "強化版『Clock Tower: Rewind』が現行の家庭用ゲーム機とPC向けに海外でも発売されています（2024年）。"
+    },
+    {
       "game": "ClockWerx",
       "system": "snes",
       "crc": [
@@ -1272,7 +1323,9 @@
           "status": "partial",
           "url": "https://cdromance.com/translations/clockwerx-english-translation"
         }
-      ]
+      ],
+      "note": "Sold in English on computers as ClockWerx (1995).",
+      "note_ja": "海外ではパソコン版の『ClockWerx』が発売されています（1995年）。"
     },
     {
       "game": "Columns",
@@ -1281,7 +1334,9 @@
         "005C77F5"
       ],
       "english": "none",
-      "patches": []
+      "patches": [],
+      "note": "Sold in English in arcades and on Sega consoles.",
+      "note_ja": "海外ではアーケード版とセガのゲーム機版が発売されています。"
     },
     {
       "game": "Computer Nouryoku Kaiseki - Ultra Baken",
@@ -1317,7 +1372,9 @@
         "A26DC1DE"
       ],
       "english": "none",
-      "patches": []
+      "patches": [],
+      "note": "The arcade original is sold in English through Arcade Archives (2023).",
+      "note_ja": "アーケード版が『アーケードアーカイブス』で海外でも配信されています（2023年）。"
     },
     {
       "game": "Cosmo Police Galivan II - Arrow of Justice",
@@ -1644,6 +1701,17 @@
       "patches": []
     },
     {
+      "game": "Deae Tonosama Appare Ichiban",
+      "system": "snes",
+      "crc": [
+        "6E42D71B"
+      ],
+      "english": "none",
+      "patches": [],
+      "note": "Sold in English as Feudal Bros: Tonosama #1 on current consoles and PC (2025).",
+      "note_ja": "『Feudal Bros: Tonosama #1』の題名で、現行の家庭用ゲーム機とPC向けに海外でも発売されています（2025年）。"
+    },
+    {
       "game": "Dear Boys",
       "system": "snes",
       "crc": [
@@ -1659,7 +1727,9 @@
         "CA46FD3B"
       ],
       "english": "none",
-      "patches": []
+      "patches": [],
+      "note": "The arcade original was sold in English as Mutant Fighter (1991).",
+      "note_ja": "アーケード版が『Mutant Fighter』の題名で海外で稼働しました（1991年）。"
     },
     {
       "game": "Dekitate High School",
@@ -1719,6 +1789,18 @@
       "patches": []
     },
     {
+      "game": "Derby Stallion III",
+      "system": "snes",
+      "crc": [
+        "75EEEB3F",
+        "7E97AE6A",
+        "5F3E5279",
+        "36768B55"
+      ],
+      "english": "none",
+      "patches": []
+    },
+    {
       "game": "Dezaemon",
       "system": "snes",
       "crc": [
@@ -1773,7 +1855,9 @@
           "status": "complete",
           "url": "https://cdromance.com/translations/dokapon-3-2-1-arashi-o-yobu-yuujou-english-translation"
         }
-      ]
+      ],
+      "note": "Sold in English only as the later remake Dokapon Kingdom (PlayStation 2 and Wii).",
+      "note_ja": "英語版は後のリメイク『Dokapon Kingdom』（PlayStation 2、Wii）のみです。"
     },
     {
       "game": "Dokapon Gaiden - Honoo no Audition",
@@ -1933,7 +2017,9 @@
           "status": "complete",
           "url": "https://cdromance.com/translations/doremi-fantasy-milon-no-dokidoki-daibouken-english-translation"
         }
-      ]
+      ],
+      "note": "Sold outside Japan on the Wii Virtual Console (2008), with its Japanese text unchanged.",
+      "note_ja": "海外でもWiiのバーチャルコンソールで配信されましたが（2008年）、日本語テキストのままです。"
     },
     {
       "game": "Dossun! Ganseki Battle",
@@ -1983,6 +2069,17 @@
       ]
     },
     {
+      "game": "Downtown - Nekketsu Baseball Monogatari - Yakyuu de Shoubu da! Kunio-kun",
+      "system": "snes",
+      "crc": [
+        "E71B7C31"
+      ],
+      "english": "none",
+      "patches": [],
+      "note": "Sold in English as Downtown River City Baseball Story in Super Technos World (2025, Switch, PlayStation 5, PC).",
+      "note_ja": "『Super Technos World』（2025年、Nintendo Switch、PlayStation 5、PC）に『Downtown River City Baseball Story』の題名で収録され、海外でも発売されています。"
+    },
+    {
       "game": "Dragon Ball Z - Hyper Dimension",
       "system": "snes",
       "crc": [
@@ -2008,8 +2105,8 @@
       ],
       "english": "none",
       "patches": [],
-      "note": "Released in Europe in French, never in English.",
-      "note_ja": "欧州ではフランス語版が発売されましたが、英語版はありません。"
+      "note": "Released in Europe in French. In North America only as a pre-order bonus on Nintendo Switch (2018).",
+      "note_ja": "欧州ではフランス語版が発売されました。北米ではNintendo Switchソフトの予約特典（2018年）として配布されたのみです。"
     },
     {
       "game": "Dragon Ball Z - Super Butouden 2",
@@ -2027,8 +2124,8 @@
           "url": "https://cdromance.com/translations/dragon-ball-z-super-butouden-2-english-translation"
         }
       ],
-      "note": "Released in Europe in French, never in English.",
-      "note_ja": "欧州ではフランス語版が発売されましたが、英語版はありません。"
+      "note": "Released in Europe in French. Also a Nintendo 3DS pre-order bonus in the West (2015), in Japanese.",
+      "note_ja": "欧州ではフランス語版が発売されました。海外ではニンテンドー3DSソフトの予約特典（2015年）として日本語版も配布されています。"
     },
     {
       "game": "Dragon Ball Z - Super Butouden 3",
@@ -2114,6 +2211,42 @@
       ]
     },
     {
+      "game": "Dragon Quest I & II",
+      "system": "snes",
+      "crc": [
+        "98BB6853"
+      ],
+      "english": "patch",
+      "patches": [
+        {
+          "by": "RadMageIRL",
+          "version": "0.4",
+          "status": "complete",
+          "url": "https://cdromance.com/translations/dragon-quest-i-ii-english-translation"
+        }
+      ],
+      "note": "Sold in English on the Game Boy Color as Dragon Warrior I & II (2000).",
+      "note_ja": "海外ではゲームボーイカラー版が『Dragon Warrior I & II』の題名で発売されています（2000年）。"
+    },
+    {
+      "game": "Dragon Quest III - Soshite Densetsu e...",
+      "system": "snes",
+      "crc": [
+        "13836BD2"
+      ],
+      "english": "patch",
+      "patches": [
+        {
+          "by": "DQ Translations",
+          "version": "1.1",
+          "status": "complete",
+          "url": "https://cdromance.com/translations/dragon-quest-iii-english-translation"
+        }
+      ],
+      "note": "Sold in English on the Game Boy Color as Dragon Warrior III (2001).",
+      "note_ja": "海外ではゲームボーイカラー版が『Dragon Warrior III』の題名で発売されています（2001年）。"
+    },
+    {
       "game": "Dragon Quest V - Tenkuu no Hanayome",
       "system": "snes",
       "crc": [
@@ -2172,8 +2305,8 @@
           "url": "https://cdromance.com/translations/dragon-slayer-the-legend-of-heroes-english-translation-2"
         }
       ],
-      "note": "Existing patch is an AI/machine translation; a human-edited translation is still welcome.",
-      "note_ja": "既存のパッチはAI・機械翻訳のため、人手による翻訳や推敲の余地があります。"
+      "note": "Existing patch is an AI/machine translation; a human-edited translation is still welcome. Sold in English on the TurboGrafx-CD as Dragon Slayer: The Legend of Heroes (1992).",
+      "note_ja": "既存のパッチはAI・機械翻訳のため、人手による翻訳や推敲の余地があります。海外ではTurboGrafx-CD版が『Dragon Slayer: The Legend of Heroes』の題名で発売されています（1992年）。"
     },
     {
       "game": "Dragon Slayer - Eiyuu Densetsu II",
@@ -2587,22 +2720,22 @@
       ]
     },
     {
-      "game": "Fighter's History - Mizoguchi Kikiippatsu!!",
+      "game": "Final Fantasy V",
       "system": "snes",
       "crc": [
-        "65BB5DC4"
+        "C1BC267D"
       ],
-      "english": "none",
-      "patches": []
-    },
-    {
-      "game": "Final Fantasy IV - Easy Type",
-      "system": "snes",
-      "crc": [
-        "6CDA700C"
+      "english": "patch",
+      "patches": [
+        {
+          "by": "RPGe",
+          "version": "1.10",
+          "status": "complete",
+          "url": "https://cdromance.com/translations/final-fantasy-v-english-translation"
+        }
       ],
-      "english": "none",
-      "patches": []
+      "note": "Sold in English on PlayStation (1999) and later systems.",
+      "note_ja": "海外ではPlayStation版（1999年）以降の移植版が発売されています。"
     },
     {
       "game": "Final Stretch",
@@ -2795,6 +2928,32 @@
       "patches": []
     },
     {
+      "game": "Front Mission",
+      "system": "snes",
+      "crc": [
+        "FE27E061",
+        "50278B21"
+      ],
+      "english": "patch",
+      "patches": [
+        {
+          "by": "mteam",
+          "version": "1.03",
+          "status": "complete",
+          "url": "https://cdromance.com/translations/front-mission-english-translation"
+        },
+        {
+          "by": "Front Mission Translation Project",
+          "version": "1.0b",
+          "status": "complete",
+          "url": "https://romhackplaza.org/translations/front-mission-english-translation-super-nintendo",
+          "released": "2001-09-24"
+        }
+      ],
+      "note": "Sold in English as a remake on Nintendo DS (2007) and later systems.",
+      "note_ja": "海外ではニンテンドーDSのリメイク版（2007年）以降が発売されています。"
+    },
+    {
       "game": "Front Mission Series - Gun Hazard",
       "system": "snes",
       "crc": [
@@ -2843,6 +3002,25 @@
       ],
       "english": "none",
       "patches": []
+    },
+    {
+      "game": "Fushigi no Dungeon 2 - Fuurai no Shiren",
+      "system": "snes",
+      "crc": [
+        "AF5703EE",
+        "824AA6B5"
+      ],
+      "english": "patch",
+      "patches": [
+        {
+          "by": "iggypoop",
+          "version": "1.04",
+          "status": "complete",
+          "url": "https://cdromance.com/translations/fuurai-no-shiren-english-translation-addendum"
+        }
+      ],
+      "note": "Sold in English on Nintendo DS as Mystery Dungeon: Shiren the Wanderer (2008).",
+      "note_ja": "海外ではニンテンドーDS版が『Mystery Dungeon: Shiren the Wanderer』の題名で発売されています（2008年）。"
     },
     {
       "game": "G.O.D - Mezame yo to Yobu Koe ga Kikoe",
@@ -3433,7 +3611,9 @@
           "status": "complete",
           "url": "https://cdromance.com/translations/gokujou-parodius-english-translation"
         }
-      ]
+      ],
+      "note": "Sold in Europe as Fantastic Journey, in a Parodius compilation on PlayStation and Saturn.",
+      "note_ja": "欧州ではPlayStationとセガサターンの『Parodius』のコレクションに『Fantastic Journey』の題名で収録されています。"
     },
     {
       "game": "Gon",
@@ -4433,6 +4613,18 @@
       "patches": []
     },
     {
+      "game": "Jaleco Rally - Big Run - The Supreme 4WD Challenge",
+      "system": "snes",
+      "crc": [
+        "C157978C",
+        "300A1FB1"
+      ],
+      "english": "native",
+      "patches": [],
+      "note": "The Japanese release already has its text in English. Offered outside Japan through Nintendo Switch Online (2024).",
+      "note_ja": "日本版の時点で、ゲーム内テキストは英語です。海外でもNintendo Switch Onlineで配信されています（2024年）。"
+    },
+    {
       "game": "Jammes",
       "system": "snes",
       "crc": [
@@ -4771,6 +4963,24 @@
       "patches": []
     },
     {
+      "game": "Kamaitachi no Yoru",
+      "system": "snes",
+      "crc": [
+        "71C631AA"
+      ],
+      "english": "patch",
+      "patches": [
+        {
+          "by": "ButThouMust",
+          "version": "1.0",
+          "status": "complete",
+          "url": "https://cdromance.com/translations/kamaitachi-no-yoru-english-translation"
+        }
+      ],
+      "note": "Sold in English on iOS as Banshee's Last Cry (2014).",
+      "note_ja": "海外ではiOS版が『Banshee's Last Cry』の題名で配信されました（2014年）。"
+    },
+    {
       "game": "Kamen Rider",
       "system": "snes",
       "crc": [
@@ -4893,7 +5103,9 @@
           "status": "complete",
           "url": "https://cdromance.com/translations/kessen-dokapon-oukoku-iv-densetsu-no-yuusha-tachi-english-translation"
         }
-      ]
+      ],
+      "note": "Sold in English only as the later remake Dokapon Journey (Nintendo DS).",
+      "note_ja": "英語版は後のリメイク『Dokapon Journey』（ニンテンドーDS）のみです。"
     },
     {
       "game": "Kidou Butouden G Gundam",
@@ -5054,7 +5266,9 @@
           "status": "complete",
           "url": "https://cdromance.com/translations/kirby-no-kirakira-kizzu-english-translation"
         }
-      ]
+      ],
+      "note": "The Game Boy original was sold in English as Kirby's Star Stacker; this version is offered outside Japan through Nintendo Switch Online (2022).",
+      "note_ja": "ゲームボーイ版は海外で『Kirby's Star Stacker』として発売され、このSFC版もNintendo Switch Onlineで海外に配信されています（2022年）。"
     },
     {
       "game": "Kishin Douji Zenki - Battle Raiden",
@@ -5213,6 +5427,35 @@
       ],
       "english": "none",
       "patches": []
+    },
+    {
+      "game": "Kunio no Oden",
+      "system": "snes",
+      "crc": [
+        "D8939A59"
+      ],
+      "english": "none",
+      "patches": [],
+      "note": "Sold in English as Kunio's Oden in Super Technos World (2025, Switch, PlayStation 5, PC).",
+      "note_ja": "『Super Technos World』（2025年、Nintendo Switch、PlayStation 5、PC）に『Kunio's Oden』の題名で収録され、海外でも発売されています。"
+    },
+    {
+      "game": "Kunio-kun no Dodge Ball Da yo Zenin Shuugou!",
+      "system": "snes",
+      "crc": [
+        "7BF62174"
+      ],
+      "english": "patch",
+      "patches": [
+        {
+          "by": "Azelistic",
+          "version": "1.00",
+          "status": "complete",
+          "url": "https://cdromance.com/translations/kunio-kun-no-dodge-ball-da-yo-zenin-shuugou-english-translation"
+        }
+      ],
+      "note": "Sold in English as Kunio's Dodgeball Time, C'mon Guys! in Super Technos World (2025, Switch, PlayStation 5, PC).",
+      "note_ja": "『Super Technos World』（2025年、Nintendo Switch、PlayStation 5、PC）に『Kunio's Dodgeball Time, C'mon Guys!』の題名で収録され、海外でも発売されています。"
     },
     {
       "game": "Kuusou Kagaku Sekai - Gulliver Boy",
@@ -5419,7 +5662,9 @@
         "6160829B"
       ],
       "english": "none",
-      "patches": []
+      "patches": [],
+      "note": "The arcade original is sold in English through Arcade Archives (2021).",
+      "note_ja": "アーケード版が『アーケードアーカイブス』で海外でも配信されています（2021年）。"
     },
     {
       "game": "Light Fantasy",
@@ -5876,8 +6121,19 @@
           "released": "2021-10-15"
         }
       ],
-      "note": "Re-released outside Japan on Virtual Console, with its Japanese text unchanged.",
-      "note_ja": "海外でもバーチャルコンソールで配信されましたが、日本語テキストのままです。"
+      "note": "Re-released outside Japan on the Wii Virtual Console and Nintendo Switch Online, with its Japanese text unchanged.",
+      "note_ja": "海外でもWiiのバーチャルコンソールとNintendo Switch Onlineで配信されましたが、日本語テキストのままです。"
+    },
+    {
+      "game": "Mario to Wario",
+      "system": "snes",
+      "crc": [
+        "C6695E34"
+      ],
+      "english": "native",
+      "patches": [],
+      "note": "The Japanese release already has its text in English. Offered outside Japan through Nintendo Switch Online (2025).",
+      "note_ja": "日本版の時点で、ゲーム内テキストは英語です。海外でもNintendo Switch Onlineで配信されています（2025年）。"
     },
     {
       "game": "Marmalade Boy",
@@ -6036,6 +6292,24 @@
           "url": "https://cdromance.com/translations/mickey-no-tokyo-disneyland-daibouken-english-translation"
         }
       ]
+    },
+    {
+      "game": "Mickey to Donald - Magical Adventure 3",
+      "system": "snes",
+      "crc": [
+        "32EEA1E9"
+      ],
+      "english": "patch",
+      "patches": [
+        {
+          "by": "RPGONE",
+          "version": "1.5",
+          "status": "complete",
+          "url": "https://cdromance.com/translations/mickey-to-donald-magical-adventure-3-english-translation"
+        }
+      ],
+      "note": "Sold in English on the Game Boy Advance as Disney's Magical Quest 3 (2005).",
+      "note_ja": "海外ではゲームボーイアドバンス版が『Disney's Magical Quest 3』の題名で発売されています（2005年）。"
     },
     {
       "game": "Milandra",
@@ -6439,7 +6713,9 @@
         "2839940E"
       ],
       "english": "none",
-      "patches": []
+      "patches": [],
+      "note": "Crazy Climber, Moon Cresta and Frisky Tom were sold in English as arcade games; this compilation was not.",
+      "note_ja": "収録の『Crazy Climber』『Moon Cresta』『Frisky Tom』はアーケード版が海外でも展開されていますが、このコレクションは発売されていません。"
     },
     {
       "game": "Nichibutsu Arcade Classics 2 - Heiankyou Alien",
@@ -6448,7 +6724,9 @@
         "65717023"
       ],
       "english": "none",
-      "patches": []
+      "patches": [],
+      "note": "The arcade Heiankyo Alien was released in North America as Digger (1980); this compilation was not.",
+      "note_ja": "アーケード版『平安京エイリアン』は北米で『Digger』の題名で稼働しましたが（1980年）、このコレクションは発売されていません。"
     },
     {
       "game": "Nichibutsu Collection 1",
@@ -7215,7 +7493,9 @@
         "AF2A3DFE"
       ],
       "english": "none",
-      "patches": []
+      "patches": [],
+      "note": "Sold in English on computers and other consoles as Pipe Mania and Pipe Dream.",
+      "note_ja": "海外ではパソコンや他のゲーム機向けに『Pipe Mania』『Pipe Dream』の題名で発売されています。"
     },
     {
       "game": "Poi Poi Ninja World",
@@ -7266,8 +7546,8 @@
           "url": "https://cdromance.com/translations/popful-mail-english-translation"
         }
       ],
-      "note": "Existing patch is an AI/machine translation; a human-edited translation is still welcome.",
-      "note_ja": "既存のパッチはAI・機械翻訳のため、人手による翻訳や推敲の余地があります。"
+      "note": "Existing patch is an AI/machine translation; a human-edited translation is still welcome. A different version, for the Sega CD, was sold in English by Working Designs.",
+      "note_ja": "既存のパッチはAI・機械翻訳のため、人手による翻訳や推敲の余地があります。内容の異なるメガCD版は、Working Designsから北米で英語版が発売されています。"
     },
     {
       "game": "Power Lode Runner",
@@ -7324,7 +7604,9 @@
           "status": "partial",
           "url": "https://cdromance.com/translations/princess-maker-legend-of-another-world-english-translation"
         }
-      ]
+      ],
+      "note": "The computer game it reworks, Princess Maker 2, has since been sold in English.",
+      "note_ja": "原作にあたるパソコン版『プリンセスメーカー2』は、後に英語版が発売されています。"
     },
     {
       "game": "Princess Minerva",
@@ -7504,6 +7786,24 @@
       "patches": []
     },
     {
+      "game": "Rockman & Forte",
+      "system": "snes",
+      "crc": [
+        "5047E0D4"
+      ],
+      "english": "patch",
+      "patches": [
+        {
+          "by": "Aeon Genesis",
+          "version": "1.00",
+          "status": "complete",
+          "url": "https://cdromance.com/translations/rockman-forte-english-translation"
+        }
+      ],
+      "note": "Sold in English on the Game Boy Advance as Mega Man & Bass (2003).",
+      "note_ja": "海外ではゲームボーイアドバンス版が『Mega Man & Bass』の題名で発売されています（2003年）。"
+    },
+    {
       "game": "Rokudenashi Blues - Taiketsu! Tokyo Shitennou",
       "system": "snes",
       "crc": [
@@ -7547,6 +7847,43 @@
       ],
       "note": "English only as the PS2 remake, Romancing SaGa (Minstrel Song).",
       "note_ja": "英語版はPS2のリメイク版『Romancing SaGa -Minstrel Song-』のみです。"
+    },
+    {
+      "game": "Romancing Sa-Ga 2",
+      "system": "snes",
+      "crc": [
+        "54A585BC"
+      ],
+      "english": "partial",
+      "patches": [
+        {
+          "by": "Gilhide",
+          "version": "0.05c",
+          "status": "partial",
+          "url": "https://cdromance.com/translations/romancing-saga-2-english-translation"
+        }
+      ],
+      "note": "Sold in English as a remaster on mobile, consoles and PC (2016 onwards).",
+      "note_ja": "海外ではリマスター版がスマートフォン、家庭用ゲーム機、PC向けに発売されています（2016年以降）。"
+    },
+    {
+      "game": "Romancing Sa-Ga 3",
+      "system": "snes",
+      "crc": [
+        "5399BDDB",
+        "6C50C2CF"
+      ],
+      "english": "partial",
+      "patches": [
+        {
+          "by": "Mana Sword",
+          "version": "0.30",
+          "status": "partial",
+          "url": "https://cdromance.com/translations/romancing-saga-3-english-translation"
+        }
+      ],
+      "note": "Sold in English as a remaster on mobile, consoles and PC (2019).",
+      "note_ja": "海外ではリマスター版がスマートフォン、家庭用ゲーム機、PC向けに発売されています（2019年）。"
     },
     {
       "game": "RPG Tsukuru - Super Dante",
@@ -7644,7 +7981,9 @@
         "40019293"
       ],
       "english": "none",
-      "patches": []
+      "patches": [],
+      "note": "Sold in English in arcades and on the Neo Geo as Art of Fighting 2 (1994).",
+      "note_ja": "海外ではアーケードとNEOGEOで『Art of Fighting 2』の題名で展開されています（1994年）。"
     },
     {
       "game": "Saibara Rieko no Mahjong Hourouki",
@@ -7991,6 +8330,32 @@
       ]
     },
     {
+      "game": "Seiken Densetsu 3",
+      "system": "snes",
+      "crc": [
+        "863ED0B8",
+        "E8CB48AA"
+      ],
+      "english": "patch",
+      "patches": [
+        {
+          "by": "Neill Corlett",
+          "version": "1.01",
+          "status": "complete",
+          "url": "https://cdromance.com/translations/seiken-densetsu-3-english-translation"
+        },
+        {
+          "by": "LNF Translations",
+          "version": "1.01",
+          "status": "complete",
+          "url": "https://romhackplaza.org/translations/seiken-densetsu-3-english-translation-snes",
+          "released": "2000-08-27"
+        }
+      ],
+      "note": "Sold in English on Nintendo Switch as Trials of Mana, in Collection of Mana (2019).",
+      "note_ja": "海外ではNintendo Switchの『Collection of Mana』に『Trials of Mana』の題名で収録されています（2019年）。"
+    },
+    {
       "game": "Sengoku Denshou",
       "system": "snes",
       "crc": [
@@ -8004,7 +8369,9 @@
           "status": "complete",
           "url": "https://cdromance.com/translations/sengoku-denshou-english-translation"
         }
-      ]
+      ],
+      "note": "The arcade and Neo Geo original was sold in English as Sengoku (1991).",
+      "note_ja": "アーケード版とNEOGEO版は海外で『Sengoku』の題名で展開されています（1991年）。"
     },
     {
       "game": "Sengoku no Hasha - Tenkafubu e no Michi",
@@ -8032,7 +8399,9 @@
         "5956E946"
       ],
       "english": "none",
-      "patches": []
+      "patches": [],
+      "note": "Sold in English as Shanghai: Triple-Threat on 3DO and Saturn.",
+      "note_ja": "海外では3DOとセガサターンで『Shanghai: Triple-Threat』の題名で発売されています。"
     },
     {
       "game": "Shanghai III",
@@ -8130,6 +8499,25 @@
       "patches": []
     },
     {
+      "game": "Shin Megami Tensei",
+      "system": "snes",
+      "crc": [
+        "90DE2C78",
+        "A3D40A74"
+      ],
+      "english": "patch",
+      "patches": [
+        {
+          "by": "Aeon Genesis",
+          "version": "1.00",
+          "status": "complete",
+          "url": "https://cdromance.com/translations/shin-megami-tensei-english-translation-2"
+        }
+      ],
+      "note": "Sold in English on iOS (2014).",
+      "note_ja": "海外ではiOS版が配信されました（2014年）。"
+    },
+    {
       "game": "Shin Megami Tensei if...",
       "system": "snes",
       "crc": [
@@ -8182,6 +8570,24 @@
       ],
       "note": "Existing patch is an AI/machine translation; a human-edited translation is still welcome.",
       "note_ja": "既存のパッチはAI・機械翻訳のため、人手による翻訳や推敲の余地があります。"
+    },
+    {
+      "game": "Shin Nekketsu Kouha - Kunio-tachi no Banka",
+      "system": "snes",
+      "crc": [
+        "31BE696C"
+      ],
+      "english": "patch",
+      "patches": [
+        {
+          "by": "Aeon Genesis",
+          "version": "1.00",
+          "status": "complete",
+          "url": "https://cdromance.com/translations/shin-nekketsu-kouha-kunio-tachi-no-banka-english-translation"
+        }
+      ],
+      "note": "Sold in English as River City Girls Zero on current consoles and PC (2022).",
+      "note_ja": "『River City Girls Zero』の題名で、現行の家庭用ゲーム機とPC向けに海外でも発売されています（2022年）。"
     },
     {
       "game": "Shin Nihon Pro Wrestling - Chou Senshi in Tokyo Dome - Fantastic Story",
@@ -8328,6 +8734,25 @@
       "note_ja": "既存のパッチはAI・機械翻訳のため、人手による翻訳や推敲の余地があります。"
     },
     {
+      "game": "Shodai Nekketsu Kouha Kunio-kun",
+      "system": "snes",
+      "crc": [
+        "56C05339",
+        "5DF55465"
+      ],
+      "english": "patch",
+      "patches": [
+        {
+          "by": "Aeon Genesis",
+          "version": "1.00",
+          "status": "complete",
+          "url": "https://cdromance.com/translations/shodai-nekketsu-kouha-kunio-kun-english-translation"
+        }
+      ],
+      "note": "Sold in English as River City Renegade in Super Technos World (2025, Switch, PlayStation 5, PC).",
+      "note_ja": "『Super Technos World』（2025年、Nintendo Switch、PlayStation 5、PC）に『River City Renegade』の題名で収録され、海外でも発売されています。"
+    },
+    {
       "game": "Shodan Morita Shougi",
       "system": "snes",
       "crc": [
@@ -8389,6 +8814,24 @@
       ],
       "english": "none",
       "patches": []
+    },
+    {
+      "game": "Shounen Ninja Sasuke",
+      "system": "snes",
+      "crc": [
+        "C2D10E95"
+      ],
+      "english": "patch",
+      "patches": [
+        {
+          "by": "Cabal Translations",
+          "version": "1.01",
+          "status": "complete",
+          "url": "https://cdromance.com/translations/shonen-ninja-sasuke-english-translation"
+        }
+      ],
+      "note": "Sold in English as Justice Ninja Casey on current consoles (2025).",
+      "note_ja": "『Justice Ninja Casey』の題名で、現行の家庭用ゲーム機向けに海外でも発売されています（2025年）。"
     },
     {
       "game": "Shounin yo, Taishi o Idake!!",
@@ -8673,7 +9116,9 @@
         "72123EF0"
       ],
       "english": "none",
-      "patches": []
+      "patches": [],
+      "note": "Offered outside Japan as Amazing Hebereke through Nintendo Switch Online (2024).",
+      "note_ja": "海外ではNintendo Switch Onlineで『Amazing Hebereke』の題名で配信されています（2024年）。"
     },
     {
       "game": "Sugoro Quest++ - Dicenics",
@@ -8777,6 +9222,53 @@
       "patches": []
     },
     {
+      "game": "Super Bomberman - Panic Bomber World",
+      "system": "snes",
+      "crc": [
+        "FC633ECB"
+      ],
+      "english": "none",
+      "patches": [],
+      "note": "Sold in English in Super Bomberman Collection (2026), translated for that release.",
+      "note_ja": "『Super Bomberman Collection』（2026年）に収録され、その際に英語化されて海外でも発売されています。"
+    },
+    {
+      "game": "Super Bomberman 4",
+      "system": "snes",
+      "crc": [
+        "3BBAEB19"
+      ],
+      "english": "patch",
+      "patches": [
+        {
+          "by": "Svambo",
+          "version": "1.0",
+          "status": "complete",
+          "url": "https://cdromance.com/translations/super-bomberman-4-english-translation"
+        }
+      ],
+      "note": "Sold in English in Super Bomberman Collection (2026), translated for that release.",
+      "note_ja": "『Super Bomberman Collection』（2026年）に収録され、その際に英語化されて海外でも発売されています。"
+    },
+    {
+      "game": "Super Bomberman 5",
+      "system": "snes",
+      "crc": [
+        "06B1F0F5"
+      ],
+      "english": "partial",
+      "patches": [
+        {
+          "by": "Psyklax",
+          "version": "Beta",
+          "status": "partial",
+          "url": "https://cdromance.com/translations/super-bomberman-5-english-translation"
+        }
+      ],
+      "note": "Sold in English in Super Bomberman Collection (2026), translated for that release.",
+      "note_ja": "『Super Bomberman Collection』（2026年）に収録され、その際に英語化されて海外でも発売されています。"
+    },
+    {
       "game": "Super Bombliss",
       "system": "snes",
       "crc": [
@@ -8784,8 +9276,8 @@
       ],
       "english": "native",
       "patches": [],
-      "note": "The Japanese release already has its text in English.",
-      "note_ja": "日本版の時点で、ゲーム内テキストは英語です。"
+      "note": "The Japanese release already has its text in English. Included in Tetris Forever (2024), a compilation sold worldwide on current systems.",
+      "note_ja": "日本版の時点で、ゲーム内テキストは英語です。現行機向けに世界で発売されたコレクション『Tetris Forever』（2024年）に収録されています。"
     },
     {
       "game": "Super Casino 2",
@@ -9476,8 +9968,8 @@
       ],
       "english": "native",
       "patches": [],
-      "note": "The Japanese release already has its text in English.",
-      "note_ja": "日本版の時点で、ゲーム内テキストは英語です。"
+      "note": "The Japanese release already has its text in English. Sold in English on the Amiga CD32 as Super Loopz.",
+      "note_ja": "日本版の時点で、ゲーム内テキストは英語です。海外ではAmiga CD32版の『Super Loopz』が発売されています。"
     },
     {
       "game": "Super Mad Champ",
@@ -9743,7 +10235,9 @@
           "status": "partial",
           "url": "https://cdromance.com/translations/super-puyo-puyo-tsuu-english-translation"
         }
-      ]
+      ],
+      "note": "Offered outside Japan as Super Puyo Puyo 2 through Nintendo Switch Online (2019).",
+      "note_ja": "海外ではNintendo Switch Onlineで『Super Puyo Puyo 2』の題名で配信されています（2019年）。"
     },
     {
       "game": "Super Puyo Puyo Tsuu Remix",
@@ -9752,7 +10246,9 @@
         "61F903F8"
       ],
       "english": "none",
-      "patches": []
+      "patches": [],
+      "note": "The original edition is offered outside Japan as Super Puyo Puyo 2 through Nintendo Switch Online.",
+      "note_ja": "元の版は海外のNintendo Switch Onlineで『Super Puyo Puyo 2』として配信されています。"
     },
     {
       "game": "Super Real Mahjong PIV",
@@ -9877,8 +10373,8 @@
       ],
       "english": "native",
       "patches": [],
-      "note": "The Japanese release already has its text in English.",
-      "note_ja": "日本版の時点で、ゲーム内テキストは英語です。"
+      "note": "The Japanese release already has its text in English. Included in Tetris Forever (2024), a compilation sold worldwide on current systems.",
+      "note_ja": "日本版の時点で、ゲーム内テキストは英語です。現行機向けに世界で発売されたコレクション『Tetris Forever』（2024年）に収録されています。"
     },
     {
       "game": "Super Tetris 2 + Bombliss Gentei Ban",
@@ -9888,8 +10384,8 @@
       ],
       "english": "native",
       "patches": [],
-      "note": "The Japanese release already has its text in English.",
-      "note_ja": "日本版の時点で、ゲーム内テキストは英語です。"
+      "note": "The Japanese release already has its text in English. Included in Tetris Forever (2024), a compilation sold worldwide on current systems.",
+      "note_ja": "日本版の時点で、ゲーム内テキストは英語です。現行機向けに世界で発売されたコレクション『Tetris Forever』（2024年）に収録されています。"
     },
     {
       "game": "Super Tetris 3",
@@ -9899,8 +10395,8 @@
       ],
       "english": "native",
       "patches": [],
-      "note": "The Japanese release already has its text in English.",
-      "note_ja": "日本版の時点で、ゲーム内テキストは英語です。"
+      "note": "The Japanese release already has its text in English. Included in Tetris Forever (2024), a compilation sold worldwide on current systems.",
+      "note_ja": "日本版の時点で、ゲーム内テキストは英語です。現行機向けに世界で発売されたコレクション『Tetris Forever』（2024年）に収録されています。"
     },
     {
       "game": "Super Trump Collection",
@@ -10066,7 +10562,9 @@
           "status": "complete",
           "url": "https://cdromance.com/translations/sutte-hakkun-english-translation"
         }
-      ]
+      ],
+      "note": "Offered outside Japan through Nintendo Switch Online (2025).",
+      "note_ja": "海外でもNintendo Switch Onlineで配信されています（2025年）。"
     },
     {
       "game": "Sword World SFC",
@@ -10118,6 +10616,26 @@
       ],
       "english": "none",
       "patches": []
+    },
+    {
+      "game": "Tactics Ogre - Let Us Cling Together",
+      "system": "snes",
+      "crc": [
+        "DAF285A5",
+        "271E1D07",
+        "12F0A699"
+      ],
+      "english": "patch",
+      "patches": [
+        {
+          "by": "Aeon Genesis",
+          "version": "1.00",
+          "status": "complete",
+          "url": "https://cdromance.com/translations/tactics-ogre-let-us-cling-together-english-translation-2"
+        }
+      ],
+      "note": "Sold in English on PlayStation (1998) and in later versions.",
+      "note_ja": "海外ではPlayStation版（1998年）以降が発売されています。"
     },
     {
       "game": "Tadaima Yuusha Boshuuchuu Okawari",
@@ -10206,6 +10724,30 @@
       ],
       "english": "none",
       "patches": []
+    },
+    {
+      "game": "Tales of Phantasia",
+      "system": "snes",
+      "crc": [
+        "E9946B84"
+      ],
+      "english": "patch",
+      "patches": [
+        {
+          "by": "mmmcheseburger3",
+          "version": "1.0",
+          "status": "complete",
+          "url": "https://cdromance.com/translations/tales-of-phantasia-dejap-dialogue-edit"
+        },
+        {
+          "by": "DeJap Translations",
+          "version": "1.2",
+          "status": "complete",
+          "url": "https://cdromance.com/translations/tales-of-phantasia-english-translation-2"
+        }
+      ],
+      "note": "Sold in English on the Game Boy Advance (2006).",
+      "note_ja": "海外ではゲームボーイアドバンス版が発売されています（2006年）。"
     },
     {
       "game": "Tamagotch Town",
@@ -10314,7 +10856,9 @@
           "status": "complete",
           "url": "https://cdromance.com/translations/tetris-battle-gaiden-english-translation"
         }
-      ]
+      ],
+      "note": "Included in Tetris Forever (2024), a compilation sold worldwide on current systems.",
+      "note_ja": "現行機向けに世界で発売されたコレクション『Tetris Forever』（2024年）に収録されています。"
     },
     {
       "game": "Tetsuwan Atom",
@@ -10418,7 +10962,9 @@
           "url": "https://romhackplaza.org/translations/torneko-no-daibouken-fushigi-no-dungeon-english-translation-snes",
           "released": "2008-05-24"
         }
-      ]
+      ],
+      "note": "Sold in English as Dragon Quest Heroes: Torneko's Mystery Dungeon - Classic HD (2026), a remaster on current systems.",
+      "note_ja": "2026年の現行機向けリマスター版が『Dragon Quest Heroes: Torneko's Mystery Dungeon - Classic HD』の題名で海外でも発売されています。"
     },
     {
       "game": "Tottemo! Lucky Man - Lucky Cookie Roulette de Totsugekii",
@@ -10619,7 +11165,9 @@
           "status": "partial",
           "url": "https://cdromance.com/translations/ultima-kyouryuu-teikoku-english-translation"
         }
-      ]
+      ],
+      "note": "The computer original was sold in English as Worlds of Ultima: The Savage Empire (1990).",
+      "note_ja": "パソコン版が『Worlds of Ultima: The Savage Empire』の題名で海外で発売されています（1990年）。"
     },
     {
       "game": "Ultra Baseball Jitsumei Ban",
@@ -10682,6 +11230,24 @@
       ],
       "english": "none",
       "patches": []
+    },
+    {
+      "game": "Umihara Kawase",
+      "system": "snes",
+      "crc": [
+        "393CCCA2"
+      ],
+      "english": "patch",
+      "patches": [
+        {
+          "by": "satsu",
+          "version": "0.90",
+          "status": "complete",
+          "url": "https://cdromance.com/translations/umihara-kawase-english-translation"
+        }
+      ],
+      "note": "Sold in English on PC (2015).",
+      "note_ja": "海外ではPC版が配信されています（2015年）。"
     },
     {
       "game": "Umizuri Meijin - Suzuki Hen",
@@ -10806,7 +11372,9 @@
         "5B30EDD9"
       ],
       "english": "none",
-      "patches": []
+      "patches": [],
+      "note": "Sold in North America on the Saturn as Winning Post.",
+      "note_ja": "北米ではセガサターン版が『Winning Post』の題名で発売されています。"
     },
     {
       "game": "Winning Post 2",
@@ -10881,7 +11449,9 @@
           "url": "https://romhackplaza.org/translations/wizardry-i-ii-iii-story-of-llylgamyn-english-translation-super-nintendo",
           "released": "2023-02-22"
         }
-      ]
+      ],
+      "note": "All three games were sold in English on computers.",
+      "note_ja": "3作とも海外でパソコン版が発売されています。"
     },
     {
       "game": "Wizardry VI - Kindan no Mahitsu",
@@ -10897,7 +11467,9 @@
           "status": "complete",
           "url": "https://cdromance.com/translations/wizardry-vi-kindan-no-mafude-english-translation"
         }
-      ]
+      ],
+      "note": "Sold in English on computers as Wizardry VI: Bane of the Cosmic Forge (1990).",
+      "note_ja": "海外ではパソコン版が『Wizardry VI: Bane of the Cosmic Forge』の題名で発売されています（1990年）。"
     },
     {
       "game": "Wonder Project J - Kikai no Shounen Pino",
@@ -10956,7 +11528,9 @@
           "status": "complete",
           "url": "https://cdromance.com/translations/wrecking-crew-98-english-translation"
         }
-      ]
+      ],
+      "note": "Offered outside Japan through Nintendo Switch Online (2024).",
+      "note_ja": "海外でもNintendo Switch Onlineで配信されています（2024年）。"
     },
     {
       "game": "Xak - The Art of Visual Stage",
@@ -11415,17 +11989,6 @@
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
     },
     {
-      "game": "Acrobat Mission",
-      "system": "snes",
-      "as": "Axelay",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "1992",
-      "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
-    },
-    {
       "game": "ActRaiser 2 - Chinmoku e no Seisen",
       "system": "snes",
       "as": "ActRaiser 2",
@@ -11585,17 +12148,6 @@
       ],
       "year": "1994",
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
-    },
-    {
-      "game": "Bike Daisuki! Hashiriya Tamashii",
-      "system": "snes",
-      "as": "Rider's Spirits",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2024",
-      "source": "https://gematsu.com/2024/05/riders-spirits-for-ps5-xbox-series-ps4-xbox-one-and-switch-launches-june-7"
     },
     {
       "game": "Blackthorne - Fukushuu no Kuroki Toge",
@@ -11774,17 +12326,6 @@
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
     },
     {
-      "game": "Clock Tower",
-      "system": "snes",
-      "as": "Clock Tower: Rewind",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2024",
-      "source": "https://en.wikipedia.org/wiki/Clock_Tower_(1995_video_game)"
-    },
-    {
       "game": "Cosmo Gang - The Puzzle",
       "system": "snes",
       "as": "Pac-Attack",
@@ -11828,17 +12369,6 @@
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
     },
     {
-      "game": "Deae Tonosama Appare Ichiban",
-      "system": "snes",
-      "as": "Feudal Bros: Tonosama #1",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2025",
-      "source": "https://en.wikipedia.org/wiki/Deae_Tonosama:_Appare_Ichiban"
-    },
-    {
       "game": "Demon's Blazon - Makaimura Monshou Hen",
       "system": "snes",
       "as": "Demon's Crest",
@@ -11857,16 +12387,6 @@
         "USA"
       ],
       "year": "1995",
-      "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
-    },
-    {
-      "game": "Derby Stallion III",
-      "system": "snes",
-      "as": "Michael Andretti's Indy Car Challenge",
-      "regions": [
-        "USA"
-      ],
-      "year": "1994",
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
     },
     {
@@ -11944,17 +12464,6 @@
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
     },
     {
-      "game": "Downtown - Nekketsu Baseball Monogatari - Yakyuu de Shoubu da! Kunio-kun",
-      "system": "snes",
-      "as": "Downtown River City Baseball Story (Super Technos World)",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2025",
-      "source": "https://www.kuniokun.jp/technos_world/en/"
-    },
-    {
       "game": "Dr. Mario",
       "system": "snes",
       "as": "Tetris & Dr. Mario",
@@ -11963,28 +12472,6 @@
         "Europe"
       ],
       "year": "1994",
-      "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
-    },
-    {
-      "game": "Dragon Quest I & II",
-      "system": "snes",
-      "as": "Dragon Warrior I & II (Game Boy Color)",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2000",
-      "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
-    },
-    {
-      "game": "Dragon Quest III - Soshite Densetsu e...",
-      "system": "snes",
-      "as": "Dragon Warrior III (Game Boy Color)",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2001",
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
     },
     {
@@ -12071,6 +12558,17 @@
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
     },
     {
+      "game": "Fighter's History - Mizoguchi Kikiippatsu!!",
+      "system": "snes",
+      "as": "Fighter's History Mizoguchi (Data East Classic Collection)",
+      "regions": [
+        "USA",
+        "Europe"
+      ],
+      "year": "2017",
+      "source": "https://www.nintendolife.com/news/2017/10/retro-bit_lifts_the_lid_on_its_multi-cart_collections_for_the_nes_and_snes"
+    },
+    {
       "game": "Fighting Baseball",
       "system": "snes",
       "as": "MLBPA Baseball",
@@ -12091,6 +12589,17 @@
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
     },
     {
+      "game": "Final Fantasy IV - Easy Type",
+      "system": "snes",
+      "as": "Final Fantasy II (Final Fantasy IV)",
+      "regions": [
+        "USA",
+        "Europe"
+      ],
+      "year": "1991",
+      "source": "https://en.wikipedia.org/wiki/Final_Fantasy_IV"
+    },
+    {
       "game": "Final Fantasy USA - Mystic Quest",
       "system": "snes",
       "as": "Final Fantasy Mystic Quest",
@@ -12100,17 +12609,6 @@
       ],
       "year": "1992",
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
-    },
-    {
-      "game": "Final Fantasy V",
-      "system": "snes",
-      "as": "Final Fantasy V (Final Fantasy Anthology)",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "1999",
-      "source": "https://en.wikipedia.org/wiki/Final_Fantasy_V"
     },
     {
       "game": "Final Fantasy VI",
@@ -12166,17 +12664,6 @@
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
     },
     {
-      "game": "Front Mission",
-      "system": "snes",
-      "as": "Front Mission (Nintendo DS)",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2007",
-      "source": "https://en.wikipedia.org/wiki/Front_Mission_(video_game)"
-    },
-    {
       "game": "Full Power",
       "system": "snes",
       "as": "Full Throttle: All-American Racing",
@@ -12186,17 +12673,6 @@
       ],
       "year": "1995",
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
-    },
-    {
-      "game": "Fushigi no Dungeon 2 - Fuurai no Shiren",
-      "system": "snes",
-      "as": "Mystery Dungeon: Shiren the Wanderer (Nintendo DS)",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2008",
-      "source": "https://en.wikipedia.org/wiki/Mystery_Dungeon:_Shiren_the_Wanderer"
     },
     {
       "game": "Gaia Gensouki",
@@ -12495,17 +12971,6 @@
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
     },
     {
-      "game": "Jaleco Rally - Big Run - The Supreme 4WD Challenge",
-      "system": "snes",
-      "as": "Big Run (Nintendo Switch Online)",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2024",
-      "source": "https://gematsu.com/2024/09/snes-nintendo-switch-online-adds-battletoads-double-dragon-big-run-cosmo-gang-the-puzzle-and-kunio-kun-no-dodgeball-da-yo-zenin-shuugou"
-    },
-    {
       "game": "Jerry Boy",
       "system": "snes",
       "as": "Smart Ball",
@@ -12624,15 +13089,15 @@
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
     },
     {
-      "game": "Kamaitachi no Yoru",
+      "game": "Kaizou Choujin Shubibinman Zero",
       "system": "snes",
-      "as": "Banshee's Last Cry (iOS)",
+      "as": "Shockman Zero",
       "regions": [
         "USA",
         "Europe"
       ],
-      "year": "2014",
-      "source": "https://en.wikipedia.org/wiki/Banshee%27s_Last_Cry"
+      "year": "2025",
+      "source": "https://en.wikipedia.org/wiki/Cyber_Citizen_Shockman_Zero"
     },
     {
       "game": "Karura Ou",
@@ -12753,28 +13218,6 @@
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
     },
     {
-      "game": "Kunio no Oden",
-      "system": "snes",
-      "as": "Kunio's Oden (Super Technos World)",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2025",
-      "source": "https://www.kuniokun.jp/technos_world/en/"
-    },
-    {
-      "game": "Kunio-kun no Dodge Ball Da yo Zenin Shuugou!",
-      "system": "snes",
-      "as": "Kunio's Dodgeball Time, C'mon Guys! (Super Technos World)",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2025",
-      "source": "https://www.kuniokun.jp/technos_world/en/"
-    },
-    {
       "game": "Larry Nixon's Super Bass Fishing",
       "system": "snes",
       "as": "TNN Bass Tournament of Champions",
@@ -12881,17 +13324,6 @@
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
     },
     {
-      "game": "Mario to Wario",
-      "system": "snes",
-      "as": "Mario & Wario (Nintendo Switch Online)",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2025",
-      "source": "https://gameinformer.com/2025/10/09/1993s-mario-wario-finally-comes-west-as-nintendo-switch-online-adds-three-snes-games"
-    },
-    {
       "game": "Marvel Super Heroes - War of the Gems",
       "system": "snes",
       "as": "Marvel Super Heroes In War Of The Gems",
@@ -12933,17 +13365,6 @@
       ],
       "year": "1992",
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
-    },
-    {
-      "game": "Mickey to Donald - Magical Adventure 3",
-      "system": "snes",
-      "as": "Disney's Magical Quest 3 (Game Boy Advance)",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2005",
-      "source": "https://en.wikipedia.org/wiki/Disney%27s_Magical_Quest"
     },
     {
       "game": "Mickey to Minnie - Magical Adventure 2",
@@ -13457,17 +13878,6 @@
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
     },
     {
-      "game": "Rockman & Forte",
-      "system": "snes",
-      "as": "Mega Man & Bass (Game Boy Advance)",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2003",
-      "source": "https://en.wikipedia.org/wiki/Mega_Man_%26_Bass"
-    },
-    {
       "game": "Rockman 7 - Shukumei no Taiketsu!",
       "system": "snes",
       "as": "Mega Man 7",
@@ -13487,28 +13897,6 @@
       ],
       "year": "1994",
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
-    },
-    {
-      "game": "Romancing Sa-Ga 2",
-      "system": "snes",
-      "as": "Romancing SaGa 2 (remaster)",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2016",
-      "source": "https://en.wikipedia.org/wiki/Romancing_SaGa_2"
-    },
-    {
-      "game": "Romancing Sa-Ga 3",
-      "system": "snes",
-      "as": "Romancing SaGa 3 (remaster)",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2019",
-      "source": "https://en.wikipedia.org/wiki/Romancing_SaGa_3"
     },
     {
       "game": "Royal Conquest",
@@ -13607,17 +13995,6 @@
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
     },
     {
-      "game": "Seiken Densetsu 3",
-      "system": "snes",
-      "as": "Trials of Mana (Collection of Mana)",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2019",
-      "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
-    },
-    {
       "game": "Septentrion",
       "system": "snes",
       "as": "Sos",
@@ -13648,28 +14025,6 @@
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
     },
     {
-      "game": "Shin Megami Tensei",
-      "system": "snes",
-      "as": "Shin Megami Tensei (iOS)",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2014",
-      "source": "https://en.wikipedia.org/wiki/Shin_Megami_Tensei_(video_game)"
-    },
-    {
-      "game": "Shin Nekketsu Kouha - Kunio-tachi no Banka",
-      "system": "snes",
-      "as": "River City Girls Zero",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2022",
-      "source": "https://en.wikipedia.org/wiki/River_City_Girls_Zero"
-    },
-    {
       "game": "Shin Star Trek - Ooinaru Isan IFD no Nazo o Oe",
       "system": "snes",
       "as": "Star Trek: The Next Generation - Future's Past",
@@ -13688,28 +14043,6 @@
       ],
       "year": "1992",
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
-    },
-    {
-      "game": "Shodai Nekketsu Kouha Kunio-kun",
-      "system": "snes",
-      "as": "River City Renegade (Super Technos World)",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2025",
-      "source": "https://www.kuniokun.jp/technos_world/en/"
-    },
-    {
-      "game": "Shounen Ninja Sasuke",
-      "system": "snes",
-      "as": "Justice Ninja Casey",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2025",
-      "source": "https://en.wikipedia.org/wiki/Sh%C5%8Dnen_Ninja_Sasuke"
     },
     {
       "game": "Simpsons, The - Bart no Fushigi na Yume no Daibouken",
@@ -13891,39 +14224,6 @@
       ],
       "year": "1994",
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
-    },
-    {
-      "game": "Super Bomberman - Panic Bomber World",
-      "system": "snes",
-      "as": "Super Bomberman: Panic Bomber W",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2026",
-      "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
-    },
-    {
-      "game": "Super Bomberman 4",
-      "system": "snes",
-      "as": "Super Bomberman 4 (Super Bomberman Collection)",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2026",
-      "source": "https://en.wikipedia.org/wiki/Super_Bomberman_Collection"
-    },
-    {
-      "game": "Super Bomberman 5",
-      "system": "snes",
-      "as": "Super Bomberman 5 (Super Bomberman Collection)",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2026",
-      "source": "https://en.wikipedia.org/wiki/Super_Bomberman_Collection"
     },
     {
       "game": "Super Casino - Caesars Palace",
@@ -14273,9 +14573,20 @@
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
     },
     {
+      "game": "Super Sangokushi II",
+      "system": "snes",
+      "as": "Romance of the Three Kingdoms II",
+      "regions": [
+        "USA",
+        "Europe"
+      ],
+      "year": "1991",
+      "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
+    },
+    {
       "game": "Super Shanghai - Dragon's Eye",
       "system": "snes",
-      "as": "TKO Super Championship Boxing",
+      "as": "Shanghai II: Dragon's Eye",
       "regions": [
         "USA",
         "Europe"
@@ -14401,17 +14712,6 @@
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
     },
     {
-      "game": "Tactics Ogre - Let Us Cling Together",
-      "system": "snes",
-      "as": "Tactics Ogre: Let Us Cling Together (PlayStation)",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "1998",
-      "source": "https://en.wikipedia.org/wiki/Tactics_Ogre"
-    },
-    {
       "game": "Taiketsu!! Brass Numbers",
       "system": "snes",
       "as": "Doomsday Warrior",
@@ -14452,17 +14752,6 @@
       ],
       "year": "1994",
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
-    },
-    {
-      "game": "Tales of Phantasia",
-      "system": "snes",
-      "as": "Tales of Phantasia (Game Boy Advance)",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2006",
-      "source": "https://en.wikipedia.org/wiki/Tales_of_Phantasia"
     },
     {
       "game": "Tatakae Genshijin 2 - Rookie no Bouken",
@@ -14506,6 +14795,17 @@
         "Europe"
       ],
       "year": "1992",
+      "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
+    },
+    {
+      "game": "Teitoku no Ketsudan",
+      "system": "snes",
+      "as": "P.T.O.: Pacific Theater of Operations",
+      "regions": [
+        "USA",
+        "Europe"
+      ],
+      "year": "1993",
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
     },
     {
@@ -14630,17 +14930,6 @@
       ],
       "year": "1993",
       "source": "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games"
-    },
-    {
-      "game": "Umihara Kawase",
-      "system": "snes",
-      "as": "Umihara Kawase (PC)",
-      "regions": [
-        "USA",
-        "Europe"
-      ],
-      "year": "2015",
-      "source": "https://en.wikipedia.org/wiki/Umihara_Kawase"
     },
     {
       "game": "Undercover Cops",
